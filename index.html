@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to the HR Portal</h1>
+        <nav>
+            <ul>
+                 <li><a href="#employees">Employees</a></li>
+                 <section id="employees">
+                    <h2>Employee Directory</h2>
+                    <form id="employee-form">
+                        <input type="text" id="emp-name" placeholder="Name" required>
+                        <input type="text" id="emp-role" placeholder="Role" required>
+                        <button type="submit">Add employee</button>
+                    </form>
+                    <div id="employee-list"></div>
+                 </section>
+            <li><a href="#jobs">Job Openings</a></li>
+            <li><a href="#contact">Contact HR</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="jobs">
+        <h2>job openings</h2>
+        <ul>
+            <li>Soft Engineer- Full Time</li>
+            <li>HR Specialist - Full Time</li>
+            <li>Intern - Part Time</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact HR</h2>
+        <form id="contact-form">
+            <label>Name:</label>
+            <input type="text" id="name" required>
+            <label>Email:</label>
+            <input type="email" id="email" required>
+            <label>Message:</label>
+            <textarea id="Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2026 Bluelion HR Portal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
